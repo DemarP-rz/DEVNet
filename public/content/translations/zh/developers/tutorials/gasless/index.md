@@ -356,8 +356,8 @@ React 钩子 [`useCallback`](https://react.dev/reference/react/useCallback) 允�
 
 ## 结论 {#conclusion}
 
-此时，你应该能够为你的 dapp 用户创建无 Gas 体验，代价是某种程度的中心化。
+到目前为止，你应该能够为你的去中心化应用 (dapp) 用户创建无 Gas 体验，但这需要以一定程度的中心化为代价。
 
-然而，这仅适用于支持 ERC-712 的智能合约。例如，要转账 ERC-20 代币，必须由所有者签署交易，而不仅仅是消息。解决方案是[账户抽象 (ERC-4337)](https://docs.erc4337.io/index.html)。我希望在未来写一篇关于它的教程。
+然而，这仅适用于支持 ERC-712 的智能合约。例如，要转账 ERC-20 代币，必须由所有者签署交易，而不仅仅是签署消息。最简单的解决方案是让资产不归 EOA 地址所有，而是归一个单独的合约所有（这是[账户抽象](/roadmap/account-abstraction/)的一种简单形式）。你可以在[后续教程](/developers/tutorials/gasless-token)中了解更多相关信息。
 
-[在这里查看我的更多作品](https://cryptodocguy.pro/)。
+[点击此处查看我的更多作品](https://cryptodocguy.pro/)。
